@@ -73,6 +73,4 @@ The extension is **autonomous** — it does not depend on ImageStitch Integrated
 
 Created by **Adeliox**.
 
-Built with Claude by Anthropic.
-
 Faceswap LoRA by [Alissonerdx](https://huggingface.co/Alissonerdx/BFS-Best-Face-Swap).
