@@ -8,6 +8,15 @@ A Forge-Neo extension for head/face swapping using **Flux.2 Klein** and a Facesw
 
 Swaps an entire head (face + hair) from a reference photo onto a target image during generation. Unlike InsightFace-based swappers (Reactor, InstaSwap) that produce plastic-looking faces, this extension uses Flux.2 Klein's native `reference_latents` mechanism — the head is **generated** by the model with correct lighting, skin tone, and micro-details matching the scene.
 
+## Two modes
+
+The extension works in two ways depending on the prompt:
+
+- **Empty prompt + LoRA BFS** → **Head swap**: the LoRA takes over and swaps the head from the reference face onto the target image. Best for face/head replacement.
+- **Descriptive prompt + LoRA BFS** → **Creative edit**: the prompt guides the generation, the reference image is used as visual context. Klein generates both elements together with coherent lighting and composition. Useful for compositing, style transfer, adding objects, changing backgrounds, etc.
+
+The prompt prevails over the LoRA. If you describe a scene, Klein follows the prompt. If you leave it empty, the LoRA does the head swap.
+
 ## Requirements
 
 - **Forge-Neo** (Stable Diffusion WebUI Forge - Neo)
